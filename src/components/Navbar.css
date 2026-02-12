@@ -124,6 +124,7 @@
   left: -100%;
   width: 260px;
   height: 100vh;
+   color: white;  
   background: #0f172a;
   display: flex;
   flex-direction: column;
