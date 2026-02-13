@@ -38,7 +38,12 @@ const Navbar = () => {
               Login
             </button>
 
-            <button className="book-btn">Book Now</button>
+            <button
+              className="book-btn"
+              onClick={() => handleNavigation("/BookNow")}
+            >
+              Book Now
+            </button>
           </div>
 
           {/* Hamburger */}
@@ -69,7 +74,12 @@ const Navbar = () => {
           Login
         </button>
 
-        <button className="book-btn">Book Now</button>
+        <button
+          className="book-btn"
+          onClick={() => handleNavigation("/BookNow")}
+        >
+          Book Now
+        </button>
       </div>
     </>
   );

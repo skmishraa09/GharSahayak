@@ -8,6 +8,7 @@ import HowItWorks from "./pages/HowItWorks";
 import Pricing from "./pages/Pricing";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import BookNow from "./pages/BookNow";
 const App: React.FC = () => {
   return (
     <BrowserRouter>
@@ -28,6 +29,7 @@ const App: React.FC = () => {
         <Route path="/Pricing" element={<Pricing />} />
         <Route path="/About" element={<About />} />
         <Route path="/Contact" element={<Contact />} />
+        <Route path="/BookNow" element={<BookNow />} />
       </Routes>
 
       <Footer />
