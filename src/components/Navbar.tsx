@@ -26,10 +26,10 @@ const Navbar = () => {
           <div className="nav-links-desktop">
             <a onClick={() => handleNavigation("/")}>Home</a>
             <a onClick={() => handleNavigation("/Services")}>Services</a>
-            <a>Pricing</a>
-            <a>How It Works</a>
-            <a>About</a>
-            <a>Contact</a>
+            <a onClick={() => handleNavigation("/Pricing")}>Pricing</a>
+            <a onClick={() => handleNavigation("/HowItWorks")}>How It Works</a>
+            <a onClick={() => handleNavigation("/About")}>About</a>
+            <a onClick={() => handleNavigation("/Contact")}>Contact</a>
 
             <button
               className="login-btn"
@@ -57,10 +57,10 @@ const Navbar = () => {
       <div className={`mobile-sidebar ${isOpen ? "active" : ""}`}>
         <a onClick={() => handleNavigation("/")}>Home</a>
         <a onClick={() => handleNavigation("/Services")}>Services</a>
-        <a>Pricing</a>
-        <a>How It Works</a>
-        <a>About</a>
-        <a>Contact</a>
+        <a onClick={() => handleNavigation("/Pricing")}>Pricing</a>
+        <a onClick={() => handleNavigation("/HowItWorks")}>How It Works</a>
+        <a onClick={() => handleNavigation("/About")}>About</a>
+        <a onClick={() => handleNavigation("/Contact")}>Contact</a>
 
         <button
           className="login-btn"
