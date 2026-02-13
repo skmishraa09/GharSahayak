@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import Login from "./pages/Login";
 import Footer from "./components/Footer";
+import Services from "./pages/Services";
 
 const App: React.FC = () => {
   return (
@@ -15,13 +16,10 @@ const App: React.FC = () => {
           element={
             <>
               <HeroSection />
-              <h1 style={{ padding: "40px", textAlign: "center" }}>
-                Home Page Content
-              </h1>
             </>
           }
         />
-
+        <Route path="/Services" element={<Services />} />
         <Route path="/login" element={<Login />} />
       </Routes>
 

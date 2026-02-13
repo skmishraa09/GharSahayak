@@ -1,0 +1,98 @@
+.services-page {
+  background: #f8fafc;
+  padding-bottom: 80px;
+}
+
+/* Hero Section */
+.services-hero {
+  text-align: center;
+  padding: 30px 20px;
+  background: #0f172a;
+  color: white;
+}
+
+.services-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.services-hero p {
+  font-size: 18px;
+  color: #cbd5e1;
+}
+
+/* Services Grid */
+.services-container {
+  max-width: 1200px;
+  margin: 60px auto 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.service-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.service-btn {
+  padding: 10px 20px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 6px;
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.service-btn:hover {
+  background: #0ea5e9;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .services-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services-container {
+    grid-template-columns: 1fr;
+  }
+
+  .services-hero h1 {
+    font-size: 28px;
+  }
+
+  .services-hero p {
+    font-size: 14px;
+  }
+}

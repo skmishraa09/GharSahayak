@@ -16,12 +16,8 @@ const Navbar = () => {
     <>
       <nav className="navbar">
         <div className="navbar-container">
-
           {/* Logo */}
-          <div
-            className="logo-container"
-            onClick={() => handleNavigation("/")}
-          >
+          <div className="logo-container" onClick={() => handleNavigation("/")}>
             <img src={logo} alt="Logo" className="logo-img" />
             <h2 className="logo-text">GharSahayak</h2>
           </div>
@@ -29,7 +25,7 @@ const Navbar = () => {
           {/* Desktop Links */}
           <div className="nav-links-desktop">
             <a onClick={() => handleNavigation("/")}>Home</a>
-            <a>Services</a>
+            <a onClick={() => handleNavigation("/Services")}>Services</a>
             <a>Pricing</a>
             <a>How It Works</a>
             <a>About</a>
@@ -42,16 +38,11 @@ const Navbar = () => {
               Login
             </button>
 
-            <button className="book-btn">
-              Book Now
-            </button>
+            <button className="book-btn">Book Now</button>
           </div>
 
           {/* Hamburger */}
-          <div
-            className="menu-icon"
-            onClick={() => setIsOpen(!isOpen)}
-          >
+          <div className="menu-icon" onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? "✖" : "☰"}
           </div>
         </div>
@@ -59,16 +50,13 @@ const Navbar = () => {
 
       {/* Overlay */}
       {isOpen && (
-        <div
-          className="overlay"
-          onClick={() => setIsOpen(false)}
-        ></div>
+        <div className="overlay" onClick={() => setIsOpen(false)}></div>
       )}
 
       {/* Mobile Sidebar */}
       <div className={`mobile-sidebar ${isOpen ? "active" : ""}`}>
         <a onClick={() => handleNavigation("/")}>Home</a>
-        <a>Services</a>
+        <a onClick={() => handleNavigation("/Services")}>Services</a>
         <a>Pricing</a>
         <a>How It Works</a>
         <a>About</a>
@@ -81,9 +69,7 @@ const Navbar = () => {
           Login
         </button>
 
-        <button className="book-btn">
-          Book Now
-        </button>
+        <button className="book-btn">Book Now</button>
       </div>
     </>
   );
