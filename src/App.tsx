@@ -9,6 +9,7 @@ import Pricing from "./pages/Pricing";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import BookNow from "./pages/BookNow";
+import ServiceSlider from "./components/ServiceSlider";
 const App: React.FC = () => {
   return (
     <BrowserRouter>
@@ -20,6 +21,7 @@ const App: React.FC = () => {
           element={
             <>
               <HeroSection />
+              <ServiceSlider/>
             </>
           }
         />
